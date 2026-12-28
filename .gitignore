@@ -1,0 +1,15 @@
+.env
+.env.*
+*.env
+*.env.*
+*.bak*
+*.db
+*.sqlite
+*.sql
+*.dump
+*.tar
+*.tar.*
+*.key
+*.pem
+id_*
+*.log
