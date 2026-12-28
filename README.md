@@ -5,6 +5,7 @@ Plataforma de automatización conversacional sobre WhatsApp Cloud API con *hando
 ## Arquitectura General
 
 ```mermaid
+%%{init: {"themeVariables": {"fontFamily": "arial"}}}%%
 flowchart LR
     Meta[Meta WhatsApp API] <-->|HTTPS| Tunnel[Cloudflare Tunnel]
     Tunnel <--> CW[Chatwoot CRM]

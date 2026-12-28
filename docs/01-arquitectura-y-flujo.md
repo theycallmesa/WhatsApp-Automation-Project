@@ -24,6 +24,7 @@ El objetivo del diseño es evitar que la bandeja principal de agentes humanos en
 ### Ciclo de Vida de una Conversación
 
 ```mermaid
+%%{init: {"themeVariables": {"fontFamily": "arial"}}}%%
 stateDiagram-v2  
     [*] --> Pendientes_Bot: Cliente escribe (Nuevo chat)  
     Pendientes_Bot --> Abiertas_Humano: Elige "Cotizar" o "Hablar con agente"  
