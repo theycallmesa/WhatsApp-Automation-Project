@@ -1,3 +1,6 @@
+[![English](https://img.shields.io/badge/Language-English-892CA0?style=flat-square)](README.en.md)
+[![Español](https://img.shields.io/badge/Idioma-Español-892CA0?style=flat-square)](README.md)
+
 # WhatsApp Automation Platform — Self-Hosted WhatsApp, CRM & DRP Architecture
 
 Plataforma de automatización conversacional sobre WhatsApp Cloud API con *handoff* humano en tiempo real, desplegada sobre infraestructura propia (*bare-metal*) con enfoque en seguridad Zero Trust, aislamiento de contenedores, observabilidad y recuperación ante desastres (DRP) verificada.
